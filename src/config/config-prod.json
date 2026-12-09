@@ -1,0 +1,9 @@
+{
+  "gitlabUrl": "https://gitlab.example.com",
+  "sonarUrl": "https://sonarqube.example.com",
+  "jiraUrl": "https://jira.example.com",
+  "oauth": {
+    "enabled": true,
+    "clientId": "your-gitlab-oauth-client-id"
+  }
+}

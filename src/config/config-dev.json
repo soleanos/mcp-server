@@ -1,0 +1,16 @@
+{
+  "gitlabUrl": "http://localhost:8123/gitlab",
+  "sonarUrl": "http://localhost:8123/sonarqube",
+  "jiraUrl": "http://localhost:8123/jira",
+  "proxy": {
+    "enabled": true,
+    "port": 8123,
+    "portalUrl": "https://portal.example.com",
+    "jiraUrl": "https://jira.example.com",
+    "ssoLoginHosts": []
+  },
+  "oauth": {
+    "enabled": true,
+    "clientId": "your-gitlab-oauth-client-id"
+  }
+}

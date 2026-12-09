@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+bin/
+.env
+.env.*
+!.env.example
+.*-cookie
+*.log
+.DS_Store
+Thumbs.db
