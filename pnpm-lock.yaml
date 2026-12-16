@@ -10,16 +10,16 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.24)
+        version: 2.1.11(hono@4.13.26)
       '@modelcontextprotocol/hono':
         specifier: ^2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@4.13.24)
+        version: 2.0.2(@modelcontextprotocol/server@2.5.0)(hono@4.13.26)
       '@modelcontextprotocol/server':
         specifier: ^2.5.0
         version: 2.5.0
       hono:
-        specifier: ^4.13.24
-        version: 4.13.24
+        specifier: ^4.13.26
+        version: 4.13.26
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -565,8 +565,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@4.13.24:
-    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hookified@1.15.1:
@@ -1072,9 +1072,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/node-server@2.1.11(hono@4.13.24)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.24
+      hono: 4.13.26
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -1108,10 +1108,10 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@4.13.24)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.5.0)(hono@4.13.26)':
     dependencies:
       '@modelcontextprotocol/server': 2.5.0
-      hono: 4.13.24
+      hono: 4.13.26
 
   '@modelcontextprotocol/server@2.5.0':
     dependencies:
@@ -1507,7 +1507,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@4.13.24: {}
+  hono@4.13.26: {}
 
   hookified@1.15.1: {}
 
